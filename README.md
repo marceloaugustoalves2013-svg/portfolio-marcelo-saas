@@ -5,6 +5,6 @@ Site catálogo/portfólio com os 12 sites de exemplo da série de nichos da Pros
 - Apresenta os 12 sites publicados: hamburgueria, pizzaria, oficina mecânica, odontologia, pet shop, academia, loja de roupas, imobiliária, advocacia, restaurante, barbearia (com área do dono) e espetinhos/delivery
 - Cada card abre o site de exemplo do nicho, já publicado na Vercel
 - Chamada para pedir um site igual, finalizando pelo WhatsApp
-- WhatsApp: (87) 99637-1946
+- WhatsApp: (87) 98847-4033
 
 Publicado na Vercel a partir deste repositório, branch `main` em produção.
